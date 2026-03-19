@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claude Paid Plans</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f7f7f8;
+      color: #1a1a2e;
+      min-height: 100vh;
+    }
+
+    header {
+      background: #1a1a2e;
+      color: #fff;
+      padding: 28px 24px;
+      text-align: center;
+    }
+    header h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.5px; }
+    header p  { margin-top: 8px; color: #b0b8d0; font-size: 1rem; }
+
+    main {
+      max-width: 1080px;
+      margin: 48px auto;
+      padding: 0 24px 64px;
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      font-weight: 600;
+      margin-bottom: 24px;
+      text-align: center;
+      color: #1a1a2e;
+    }
+
+    .plans {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0,0,0,.08);
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      transition: transform .15s, box-shadow .15s;
+    }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 8px 28px rgba(0,0,0,.12); }
+    .card.featured {
+      border: 2px solid #6c63ff;
+      position: relative;
+    }
+    .badge {
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #6c63ff;
+      color: #fff;
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .8px;
+      text-transform: uppercase;
+      padding: 4px 14px;
+      border-radius: 20px;
+    }
+
+    .plan-name  { font-size: 1.25rem; font-weight: 700; color: #1a1a2e; }
+    .plan-model { font-size: .82rem; color: #6c63ff; font-weight: 600; margin-top: 4px; }
+    .plan-price {
+      font-size: 2.2rem;
+      font-weight: 800;
+      margin: 20px 0 4px;
+      color: #1a1a2e;
+    }
+    .plan-price span { font-size: 1rem; font-weight: 400; color: #666; }
+    .plan-desc  { font-size: .9rem; color: #555; margin-bottom: 24px; line-height: 1.5; }
+
+    ul.features { list-style: none; flex: 1; }
+    ul.features li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: .9rem;
+      color: #333;
+      padding: 7px 0;
+      border-bottom: 1px solid #f0f0f0;
+    }
+    ul.features li:last-child { border-bottom: none; }
+    ul.features li::before {
+      content: "✓";
+      color: #6c63ff;
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 28px;
+      padding: 12px 0;
+      width: 100%;
+      text-align: center;
+      border-radius: 8px;
+      font-size: .95rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      background: #f0eeff;
+      color: #6c63ff;
+      transition: background .15s, color .15s;
+    }
+    .btn:hover       { background: #6c63ff; color: #fff; }
+    .btn.primary     { background: #6c63ff; color: #fff; }
+    .btn.primary:hover { background: #574fd6; }
+
+    .note {
+      margin-top: 40px;
+      text-align: center;
+      font-size: .85rem;
+      color: #888;
+      line-height: 1.6;
+    }
+    .note a { color: #6c63ff; text-decoration: none; }
+    .note a:hover { text-decoration: underline; }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: .8rem;
+      color: #aaa;
+      border-top: 1px solid #e8e8e8;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Claude — Paid Plans Overview</h1>
+    <p>A quick-reference guide to Anthropic's Claude subscription tiers</p>
+  </header>
+
+  <main>
+    <h2>Choose the plan that's right for you</h2>
+
+    <div class="plans">
+
+      <!-- Free -->
+      <div class="card">
+        <div class="plan-name">Free</div>
+        <div class="plan-model">Claude 3.5 Haiku &amp; Sonnet (limited)</div>
+        <div class="plan-price">$0 <span>/ month</span></div>
+        <div class="plan-desc">Get started with Claude at no cost — ideal for light, everyday use.</div>
+        <ul class="features">
+          <li>Access to Claude.ai web &amp; mobile</li>
+          <li>Limited daily messages</li>
+          <li>Standard response speed</li>
+          <li>File &amp; image uploads (limited)</li>
+          <li>Projects (limited storage)</li>
+        </ul>
+        <a href="https://claude.ai" target="_blank" rel="noopener noreferrer" class="btn">Get Started Free</a>
+      </div>
+
+      <!-- Pro -->
+      <div class="card featured">
+        <div class="badge">Most Popular</div>
+        <div class="plan-name">Pro</div>
+        <div class="plan-model">Claude 3.5 / 3.7 Sonnet &amp; Opus</div>
+        <div class="plan-price">$20 <span>/ month</span></div>
+        <div class="plan-desc">For individuals who want the full power of Claude for work and creative projects.</div>
+        <ul class="features">
+          <li>5× more usage than Free</li>
+          <li>Priority access during peak times</li>
+          <li>Access to latest Claude models incl. Opus</li>
+          <li>Extended file &amp; image uploads</li>
+          <li>Unlimited Projects &amp; Artifacts</li>
+          <li>Early access to new features</li>
+        </ul>
+        <a href="https://claude.ai/upgrade" target="_blank" rel="noopener noreferrer" class="btn primary">Upgrade to Pro</a>
+      </div>
+
+      <!-- Team -->
+      <div class="card">
+        <div class="plan-name">Team</div>
+        <div class="plan-model">Claude 3.5 / 3.7 Sonnet &amp; Opus</div>
+        <div class="plan-price">$25 <span>/ seat / month</span></div>
+        <div class="plan-desc">Collaborate securely with your whole team — minimum 5 seats.</div>
+        <ul class="features">
+          <li>Everything in Pro</li>
+          <li>Higher usage limits per seat</li>
+          <li>Shared Projects &amp; team workspace</li>
+          <li>Admin dashboard &amp; user management</li>
+          <li>Conversations excluded from training</li>
+          <li>Priority support</li>
+        </ul>
+        <a href="https://claude.ai/upgrade" target="_blank" rel="noopener noreferrer" class="btn">Start Team Plan</a>
+      </div>
+
+      <!-- Enterprise -->
+      <div class="card">
+        <div class="plan-name">Enterprise</div>
+        <div class="plan-model">All Claude models + API access</div>
+        <div class="plan-price">Custom <span>pricing</span></div>
+        <div class="plan-desc">Tailored for large organizations with advanced security and compliance needs.</div>
+        <ul class="features">
+          <li>Everything in Team</li>
+          <li>Unlimited usage (custom limits)</li>
+          <li>SSO / SAML &amp; SCIM provisioning</li>
+          <li>Advanced security &amp; audit logs</li>
+          <li>Custom data retention policies</li>
+          <li>Dedicated account manager</li>
+          <li>SLA &amp; uptime guarantees</li>
+        </ul>
+        <a href="https://www.anthropic.com/contact-sales" target="_blank" rel="noopener noreferrer" class="btn">Contact Sales</a>
+      </div>
+
+    </div>
+
+    <p class="note">
+      Prices and features are based on Anthropic's published plans and may change.<br />
+      For the most up-to-date information visit
+      <a href="https://www.anthropic.com/pricing" target="_blank" rel="noopener noreferrer">anthropic.com/pricing</a>.
+    </p>
+  </main>
+
+  <footer>
+    &copy; <span id="yr"></span> khubaibhassan.me &mdash; This page is for informational purposes only.
+  </footer>
+
+  <script>
+    document.getElementById("yr").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
